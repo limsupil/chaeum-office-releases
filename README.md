@@ -4,6 +4,8 @@
 
 [**최신 설치 파일과 변경 내역 보기**](https://github.com/limsupil/chaeum-office-releases/releases/latest)
 
+[0.20.0 설치 파일 받기 · Windows x64](https://github.com/limsupil/chaeum-office-releases/releases/download/v0.20.0/ChaeumOffice-0.20.0-win-x64.exe) · [0.20.0 변경 내역](https://github.com/limsupil/chaeum-office-releases/releases/tag/v0.20.0)
+
 ## 처음 설치하기
 
 1. 위 링크의 **Assets**에서 이름이 `ChaeumOffice-`로 시작하고 `-win-x64.exe`로 끝나는 파일을 받습니다. GitHub가 표시하는 Source code 압축 파일에는 설치 프로그램이 없습니다.
@@ -20,6 +22,8 @@
 
 ## 외부 AI 제어
 
-홈에서 **외부 AI 제어**를 열어 지원하는 로컬 MCP 클라이언트의 설정을 복사합니다. 설정 후 **연결 시작**을 누르고 허용할 창과 권한을 고릅니다. 작업 내용과 화면 일부가 연결한 AI 서비스에 전달될 수 있습니다. 신뢰하는 앱에만 접근을 허용하고 작업이 끝나면 **연결 종료**를 누르세요.
+0.20.0부터 **홈 → 외부 AI 제어**에서 Codex, Claude Desktop, Gemini CLI를 찾아 **등록**할 수 있습니다. 설치 위치가 바뀌면 **경로 갱신**을 누르세요. 기존 설정은 변경 전에 백업합니다. 직접 등록할 때는 **설정 복사**를 사용하세요.
+
+등록한 AI 앱을 다시 시작한 뒤 **연결 테스트**로 로컬 MCP 서버의 응답을 확인합니다. **연결 시작**을 누르고 허용할 창과 권한을 고릅니다. AI 채팅에서 “채움오피스의 공유한 창 목록을 보여 줘”라고 요청해 연결을 확인하세요. 작업 내용과 화면 일부가 연결한 AI 서비스에 전달될 수 있습니다. 신뢰하는 앱에만 접근을 허용하고 작업이 끝나면 **연결 종료**를 누르세요.
 
 공개 테스트판에서는 편집기 내부의 개인 Codex 로그인 기능이 꺼져 있습니다. 외부 AI 채팅에서 편집기를 제어할 때는 로컬 MCP를 사용합니다.
